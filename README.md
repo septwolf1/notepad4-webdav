@@ -4,6 +4,10 @@
 
 > 本项目是基于 zufuliu/notepad4（BSD 3-Clause）的第三方修改，非原作者官方版本。
 
+## 下载（免编译）
+
+已编译好的 Windows x64 便携版见 [Releases](https://github.com/septwolf1/notepad4-webdav/releases)：下载 `Notepad4-26.12-WebDAV-x64.zip`，解压即用（内置简体中文语言包）。
+
 ## 功能
 
 - 菜单 `File > WebDAV`（中文界面：`文件 > WebDAV`）：
